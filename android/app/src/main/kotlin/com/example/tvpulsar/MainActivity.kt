@@ -1,0 +1,1 @@
+package com.example.tvpulsar\n\nimport io.flutter.embedding.android.FlutterActivity\n\nclass MainActivity : FlutterActivity()\n
